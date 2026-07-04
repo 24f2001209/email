@@ -49,7 +49,7 @@ def get_stats(values: str):
     
     # Return JSON exactly as requested
     return {
-        "email": "your-logged-in-email@example.com",  # IMPORTANT: Update this line
+        "email": "24f2001209@ds.study.iitm.ac.in",  # IMPORTANT: Update this line
         "count": n,
         "sum": s,
         "min": min(nums),
